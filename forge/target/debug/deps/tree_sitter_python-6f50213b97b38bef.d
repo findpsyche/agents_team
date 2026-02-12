@@ -1,0 +1,8 @@
+M:\agents team\forge\target\debug\deps\tree_sitter_python-6f50213b97b38bef.d: C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\lib.rs C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../src/node-types.json C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../queries/highlights.scm C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../queries/tags.scm
+
+M:\agents team\forge\target\debug\deps\libtree_sitter_python-6f50213b97b38bef.rmeta: C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\lib.rs C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../src/node-types.json C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../queries/highlights.scm C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../queries/tags.scm
+
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\lib.rs:
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../src/node-types.json:
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../queries/highlights.scm:
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-python-0.23.6\bindings\rust\../../queries/tags.scm:

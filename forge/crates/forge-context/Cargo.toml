@@ -1,0 +1,14 @@
+[package]
+name = "forge-context"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+forge-core = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+notify = { workspace = true }
+notify-debouncer-full = { workspace = true }
+fd-lock = { workspace = true }

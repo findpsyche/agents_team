@@ -1,0 +1,18 @@
+[package]
+name = "forge-review"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+forge-core = { workspace = true }
+forge-llm = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tree-sitter = { workspace = true }
+tree-sitter-rust = { workspace = true }
+tree-sitter-python = { workspace = true }
+tree-sitter-typescript = { workspace = true }
+futures = { workspace = true }

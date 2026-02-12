@@ -1,0 +1,1 @@
+M:\agents\ team\forge\target\debug\libforge_core.rlib: M:\agents\ team\forge\crates\forge-core\src\agent.rs M:\agents\ team\forge\crates\forge-core\src\config.rs M:\agents\ team\forge\crates\forge-core\src\error.rs M:\agents\ team\forge\crates\forge-core\src\lib.rs M:\agents\ team\forge\crates\forge-core\src\message.rs M:\agents\ team\forge\crates\forge-core\src\task.rs

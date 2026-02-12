@@ -1,0 +1,134 @@
+cargo:rerun-if-changed=.\typescript\src\parser.c
+cargo:rerun-if-changed=.\typescript\src\scanner.c
+cargo:rerun-if-changed=.\tsx\src\parser.c
+cargo:rerun-if-changed=.\tsx\src\scanner.c
+cargo:rerun-if-changed=.\common\scanner.h
+OUT_DIR = Some(M:\agents team\forge\target\debug\build\tree-sitter-typescript-b6bffa527f7e4cca\out)
+OPT_LEVEL = Some(0)
+TARGET = Some(x86_64-pc-windows-msvc)
+CARGO_ENCODED_RUSTFLAGS = Some()
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(M:\agents team\forge\target\debug\deps;M:\agents team\forge\target\debug;C:\Users\98697\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Users\98697\bin;S:\git\Git\mingw64\bin;S:\git\Git\usr\local\bin;S:\git\Git\usr\bin;S:\git\Git\usr\bin;S:\git\Git\mingw64\bin;S:\git\Git\usr\bin;C:\Users\98697\bin;C:\Python314\Scripts;C:\Python314;M:\ADOPTIUM\bin;C:\Program Files\Common Files\Oracle\Java\javapath;M:\pYTHON\Scripts;M:\pYTHON;M:\Python1\Scripts;M:\Python1;M:\Python3.9\Scripts;M:\Python3.9;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Bandizip;S:\20Road\math\CTEX\UserData\miktex\bin;S:\20Road\math\CTEX\MiKTeX\miktex\bin;S:\20Road\math\CTEX\CTeX\ctex\bin;S:\20Road\math\CTEX\CTeX\cct\bin;S:\20Road\math\CTEX\CTeX\ty\bin;S:\20Road\math\CTEX\Ghostscript\gs9.05\bin;S:\20Road\math\CTEX\GSview\gsview;S:\20Road\math\CTEX\WinEdt;ogram Files\Common Files\Autodesk Shared;U:\local\å¾®ä¿¡webå¼€å‘è€…å·¥å…·\dll;%ANACO;DA_HOME%;%ANACONDA_HOME%\Scripts;%ANACONDA_HOME%\Library\bin;%ANACONDA_HOME%\Library\mingw-w64\bin;%ANACONDA_HOME%\Library\usr\bin;.;S:\git\Git\Program Files\Docker\Docker\resources\bin;M:\new\bin;C:\Users\98697\å¾®ä¿¡webå¼€å‘è€…å·¥å…·\dll;C:\Pro;ram Files\dotnet;ndows Kits\10\Windows Performance Toolkit;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit;N_HOME%\bin;M:\JDK\bin;M:\ADOPTIUM\bin;C:\Program Files\dotnet;M:\nodejs;C:\ProgramData\chocolatey\bin;S:\git\Git\cmd;M:\JAVA;M:\aiAgent;M:\go\bin;C:\Python314\Scripts;C:\Python314;M:\ADOPTIUM\bin;C:\Program Files\Common Files\Oracle\Java\javapath;M:\pYTHON\Scripts;M:\pYTHON;M:\Python1\Scripts;M:\Python1;M:\Python3.9\Scripts;M:\Python3.9;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Bandizip;S:\20Road\math\CTEX\UserData\miktex\bin;S:\20Road\math\CTEX\MiKTeX\miktex\bin;S:\20Road\math\CTEX\CTeX\ctex\bin;S:\20Road\math\CTEX\CTeX\cct\bin;S:\20Road\math\CTEX\CTeX\ty\bin;S:\20Road\math\CTEX\Ghostscript\gs9.05\bin;S:\20Road\math\CTEX\GSview\gsview;S:\20Road\math\CTEX\WinEdt;ogram Files\Common Files\Autodesk Shared;U:\local\å¾®ä¿¡webå¼€å‘è€…å·¥å…·\dll;%ANACO;DA_HOME%;M:\anaconda\Scripts;M:\anaconda\Library\bin;M:\anaconda\Library\mingw-w64\bin;M:\anaconda\Library\usr\bin;.;S:\git\Git\Program Files\Docker\Docker\resources\bin;M:\new\bin;C:\Users\98697\å¾®ä¿¡webå¼€å‘è€…å·¥å…·\dll;C:\Pro;ram Files\dotnet;ndows Kits\10\Windows Performance Toolkit;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit;N_HOME%\bin;M:\JDK\bin;M:\ADOPTIUM\bin;C:\Program Files\dotnet;M:\nodejs;C:\ProgramData\chocolatey\bin;S:\git\Git\cmd;M:\JAVA;M:\aiAgent;C:\Program Files\MySQL\MySQL Shell 8.0\bin;M:\anaconda;M:\anaconda\Library\mingw-w64\bin;M:\anaconda\Library\usr\bin;M:\anaconda\Library\bin;M:\anaconda\Scripts;M:\anaconda\bin;M:\anaconda\condabin;M:\anaconda\Scripts;M:\anaconda\Library\bin;M:\anaconda\Library\mingw-w64\bin;M:\anaconda\Library\usr\bin;M:\vmware\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\98697\.cargo\bin;C:\Users\98697\.local\bin;U:\python\Scripts;U:\python;M:\ana\ana;M:\ana\ana\Scripts;M:\ana\ana\Library\bin;U:\ana;U:\ana\Library\mingw-w64\bin;U:\ana\Library\usr\bin;U:\ana\Library\bin;U:\ana\Scripts;C:\Users\98697\AppData\Local\Microsoft\WindowsApps;M:\C\Microsoft VS Code\bin;M:\æ–°å»ºæ–‡ä»¶å¤¹\TEXT1\miktex\bin\x64;C:\Users\98697\.dotnet\tools;M:\D\PyCharm 2024.1.1\bin;.;M:\D\bin;.;M:\a\IntelliJ IDEA 2024.3\bin;.;M:\MAVEN\apache-maven-4.0.0-rc-1\bin;M:\ADOPTIUM\jre\bin;C:\Users\98697\AppData\Local\Programs\Ollama;C:\Users\98697\AppData\Roaming\npm;C:\Users\98697\.bun\bin;C:\Users\98697\AppData\Roaming\npm;M:\IDEA\IntelliJ IDEA 2025.3.1.1\bin;S:\git\Git\usr\bin;S:\git\Git\usr\bin;C:\Users\98697\go\bin;S:\git\Git\usr\bin\vendor_perl;S:\git\Git\usr\bin\core_perl;C:\Users\98697\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = None
+HOST = Some(x86_64-pc-windows-msvc)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+CARGO_CFG_TARGET_FEATURE = Some(cmpxchg16b,fxsr,sse,sse2,sse3)
+DEBUG = Some(true)
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+OUT_DIR = Some(M:\agents team\forge\target\debug\build\tree-sitter-typescript-b6bffa527f7e4cca\out)
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+TARGET = Some(x86_64-pc-windows-msvc)
+CARGO_CFG_TARGET_FEATURE = Some(cmpxchg16b,fxsr,sse,sse2,sse3)
+HOST = Some(x86_64-pc-windows-msvc)
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+OUT_DIR = Some(M:\agents team\forge\target\debug\build\tree-sitter-typescript-b6bffa527f7e4cca\out)
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+TARGET = Some(x86_64-pc-windows-msvc)
+CARGO_CFG_TARGET_FEATURE = Some(cmpxchg16b,fxsr,sse,sse2,sse3)
+HOST = Some(x86_64-pc-windows-msvc)
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+parser.c
+scanner.c
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(47): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(97): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(103): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(175): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(186): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(197): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(217): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(229): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(240): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(286): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\typescript\src\../../common/scanner.h(317): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+.\typescript\src\scanner.c(5): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+.\typescript\src\scanner.c(7): warning C4100: 'buffer': Î´ÒýÓÃµÄ²ÎÊý
+.\typescript\src\scanner.c(7): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+.\typescript\src\scanner.c(9): warning C4100: 'length': Î´ÒýÓÃµÄ²ÎÊý
+.\typescript\src\scanner.c(9): warning C4100: 'buffer': Î´ÒýÓÃµÄ²ÎÊý
+.\typescript\src\scanner.c(9): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+parser.c
+scanner.c
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(47): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(97): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(103): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(175): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(186): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(197): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(217): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(229): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(240): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(286): warning C4244: ¡°º¯Êý¡±: ´Ó¡°int32_t¡±×ª»»µ½¡°wint_t¡±£¬¿ÉÄÜ¶ªÊ§Êý¾Ý
+C:\Users\98697\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tree-sitter-typescript-0.23.2\tsx\src\../../common/scanner.h(317): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+.\tsx\src\scanner.c(5): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+.\tsx\src\scanner.c(7): warning C4100: 'buffer': Î´ÒýÓÃµÄ²ÎÊý
+.\tsx\src\scanner.c(7): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+.\tsx\src\scanner.c(9): warning C4100: 'length': Î´ÒýÓÃµÄ²ÎÊý
+.\tsx\src\scanner.c(9): warning C4100: 'buffer': Î´ÒýÓÃµÄ²ÎÊý
+.\tsx\src\scanner.c(9): warning C4100: 'payload': Î´ÒýÓÃµÄ²ÎÊý
+cargo:rerun-if-env-changed=AR_x86_64-pc-windows-msvc
+AR_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=AR_x86_64_pc_windows_msvc
+AR_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_AR
+HOST_AR = None
+cargo:rerun-if-env-changed=AR
+AR = None
+cargo:rerun-if-env-changed=ARFLAGS
+ARFLAGS = None
+cargo:rerun-if-env-changed=HOST_ARFLAGS
+HOST_ARFLAGS = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64_pc_windows_msvc
+ARFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64-pc-windows-msvc
+ARFLAGS_x86_64-pc-windows-msvc = None
+cargo:rustc-link-lib=static=tree-sitter-typescript
+cargo:rustc-link-search=native=M:\agents team\forge\target\debug\build\tree-sitter-typescript-b6bffa527f7e4cca\out

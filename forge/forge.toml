@@ -1,0 +1,44 @@
+# Legacy single gateway (backward compatible)
+[gateway]
+base_url = "http://localhost:3000/v1"
+api_key = "sk-xxx"
+
+# Multi-gateway example (uncomment to use):
+# [gateways.openai]
+# base_url = "https://api.openai.com/v1"
+# api_key = "sk-xxx"
+# models = ["gpt-4o-mini", "gpt-4o"]
+#
+# [gateways.anthropic]
+# base_url = "https://api.anthropic.com/v1"
+# api_key = "sk-xxx"
+# models = ["claude-opus-4-20250514"]
+
+[models]
+low = "gpt-4o-mini"
+medium = "gpt-4o"
+high = "claude-opus-4-20250514"
+
+[dispatch]
+max_concurrent_agents = 5
+max_retries = 3
+task_timeout_secs = 300
+
+[context]
+doc_path = ".forge/context.md"
+debounce_ms = 500
+
+[review]
+perspectives = ["security", "performance", "architecture", "correctness"]
+security_model = "high"
+default_model = "medium"
+
+[routing]
+# Per-agent model overrides (uncomment to use):
+# planner = "claude-opus-4-20250514"
+# executor = "gpt-4o"
+
+[tools]
+enabled = ["file_read", "file_write", "file_search", "grep", "bash", "list_dir"]
+working_dir = "."
+bash_timeout_ms = 30000

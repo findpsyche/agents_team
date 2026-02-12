@@ -1,0 +1,18 @@
+[package]
+name = "forge-agents"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+forge-core = { workspace = true }
+forge-llm = { workspace = true }
+forge-context = { workspace = true }
+forge-review = { workspace = true }
+forge-tools = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+async-trait = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
